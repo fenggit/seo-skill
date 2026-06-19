@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Skill"
+  short_description: "Google SEO diagnosis and reference workflows"
+  default_prompt: "Use $seo-skill to diagnose a Google SEO issue with local references."
